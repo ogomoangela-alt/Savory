@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Savory Culinary Portfolio - Our Dishes</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<header class="main-header">
+    <div class="logo-container">
+        <img src="images/logo.png" alt="Savory Culinary Logo" class="logo">
+        <h1>Savory Culinary Team</h1>
+    </div>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="projects.html">Our Dishes</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h2>Signature Dishes</h2>
+<section class="dishes">
+<article>
+    <h3>Grilled Chicken with Herb Sauce</h3>
+    <p><strong>Prepared by:</strong> Chef Dunson Kimani</p>
+    <img src="images/grilled-chicken.jpg" width="300">
+    <p>A flavorful grilled chicken served with fresh herb sauce and roasted vegetables.</p>
+</article>
+
+<article>
+    <h3>Chocolate Fudge Cake</h3>
+    <p><strong>Prepared by:</strong> Chef Angela Ogomo</p>
+    <img src="images/chocolate-cake.jpg" width="300">
+    <p>A rich and moist chocolate cake topped with creamy ganache.</p>
+</article>
+
+<article>
+    <h3>Swahili Pilau</h3>
+    <p><strong>Prepared by:</strong> Chef Winnie Wangui</p>
+    <img src="images/pilau.jpg" width="300">
+    <p>Aromatic rice cooked with spices and tender beef.</p>
+</article>
+
+<article>
+    <h3>BBQ Beef Ribs</h3>
+    <p><strong>Prepared by:</strong> Chef Winnie Wangui</p>
+    <img src="images/bbq-ribs.jpg" width="300">
+    <p>Slow-cooked BBQ beef ribs glazed with homemade smoky sauce.</p>
+</article>
+
+<article>
+    <h3>Vanilla Strawberry Cupcakes</h3>
+    <p><strong>Prepared by:</strong> Chef Angela Ogomo</p>
+    <img src="images/cupcakes.jpg" width="300">
+    <p>Soft vanilla cupcakes topped with fresh strawberry buttercream frosting.</p>
+</article>
+
+<article>
+    <h3>Seafood Pasta Special</h3>
+    <p><strong>Prepared by:</strong> Chef Brian Sawe</p>
+    <img src="images/seafood-pasta.jpg" width="300">
+    <p>Creamy pasta mixed with shrimp, calamari, and fresh herbs.</p>
+</article>
+
+<article>
+    <h3>Vegetable Stir Fry Deluxe</h3>
+    <p><strong>Prepared by:</strong> Chef Ruth Ndegwa</p>
+    <img src="images/stir-fry.jpg" width="300">
+    <p>A colorful mix of fresh vegetables sautéed in garlic soy sauce.</p>
+</article>
+<article>
+    <h3>Dessert Special</h3>
+    <p><strong>Prepared by:</strong> Brandlon Aloo</p>
+    <img src="images/strawberry-desert.jpg" width="300">
+    <p>A colorful mix of strawberry,raspberry and mango in strawberry yorghurt.</p>
+</article>
+</section>
+
+    
+    <section>
+    <h2>Food Gallery</h2>
+
+    <div class="gallery">
+        <img src="images/chocolate-cake.jpg" alt="Chocolate Cake">
+        <img src="images/grilled-chicken.jpg" alt="Grilled Chicken">
+        <img src="images/pilau.jpg" alt="Pilau">
+        <img src="images/cupcakes.jpg" alt="Cupcakes">
+        <img src="images/seafood-pasta.jpg" alt="Seafood Pasta">
+        <img src="images/stir-fry.jpg" alt="Stir Fry">
+        <img src="images/bbq-ribs.jpg" alt="BBQ Ribs">
+        <img src="images/strawberry-desert.jpg" alt="Desert Special">
+    </div>
+</section>
+
+    <section>
+        <h3>Book Us for Events</h3>
+
+        <form onsubmit="showMessage(event)">
+
+
+            <label for="name">Name:</label><br>
+            <input type="text" id="name" name="name" required><br><br>
+
+            <label for="email">Email:</label><br>
+            <input type="email" id="email" name="email" required><br><br>
+
+            <label for="message">Event Details:</label><br>
+            <textarea id="message" name="message" rows="5" cols="40" required></textarea><br><br>
+
+            <button type="submit">Send Booking Request</button>
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 savory culinary. All rights reserved.</p>
+    <p>Email: savoryculinary@email.com</p>
+</footer>
+<script>
+function showMessage(event) {
+    event.preventDefault();
+    alert("Thank you for booking Savory Seven Culinary Team!");
+    document.querySelector("form").reset();
+}
+</script>
+
+</body>
+</html>
